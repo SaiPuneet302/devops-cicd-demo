@@ -1,0 +1,9 @@
+{
+  "name": "devops-cicd-demo",
+  "version": "1.0.0",
+  "description": "Automated DevOps deployment demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
